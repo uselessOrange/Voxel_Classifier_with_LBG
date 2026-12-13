@@ -1,0 +1,4 @@
+numpy
+scipy
+sounddevice
+streamlit>=1.40
